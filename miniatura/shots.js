@@ -16,11 +16,12 @@ function thumb() {
   // manos vendadas
   R.fill(EL(1250, 960, 190, 70, -.12), '#f2ead8', { dir: 0, group: 'h1', maxR: 10 }); R.fill(EL(1560, 960, 190, 70, .12), '#f2ead8', { dir: 0, group: 'h2', maxR: 10 });
   // texto
-  const gold = lin(0, 300, 0, 700, [[0, '#fff3d6'], [1, '#e2b266']]);
-  R.text('LO VIO', 440, 390, '700 225px "Cormorant SC"', gold, { dir: 'edge', fallback: 10, maxR: 9, group: 'ta' });
-  R.text('TODO', 440, 620, '700 225px "Cormorant SC"', gold, { dir: 'edge', fallback: 10, maxR: 9, group: 'tb' });
-  R.text('ANA CATALINA EMMERICK', 440, 790, '500 52px "Cormorant SC"', '#f0dcae', { dir: 'edge', fallback: 10, maxR: 5, group: 'tc' });
-  R.text('VISIONES OCULTAS', 440, 930, 'italic 500 56px "Cormorant Garamond"', '#d8b878', { dir: 'edge', fallback: 10, maxR: 5, group: 'td' });
+  const gold = lin(0, 100, 0, 600, [[0, '#fff3d6'], [1, '#e2b266']]);
+  R.text('ANA', 440, 270, '700 240px "Cormorant SC"', gold, { dir: 'edge', fallback: 10, maxR: 9, group: 'ta' });
+  R.text('CATALINA', 440, 430, '700 140px "Cormorant SC"', gold, { dir: 'edge', fallback: 10, maxR: 8, group: 'tb' });
+  R.text('EMMERICK', 440, 580, '700 134px "Cormorant SC"', gold, { dir: 'edge', fallback: 10, maxR: 8, group: 'tc' });
+  R.text('LO VIO TODO', 440, 770, '700 110px "Cormorant SC"', '#ffffff', { dir: 'edge', fallback: 10, maxR: 6, group: 'td' });
+  R.text('VISIONES OCULTAS', 440, 910, 'italic 600 64px "Cormorant Garamond"', '#f0d890', { dir: 'edge', fallback: 10, maxR: 5, group: 'te' });
   return pk(R, 777);
 }
 export const SHOTS = [{ id: 'thumb', from: 0, build: thumb, cam: k => [960, 540, 1.0] }];
