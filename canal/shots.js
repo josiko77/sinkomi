@@ -23,7 +23,7 @@ function banner() {
   R.fill(P([[560, 0], [720, 0], [1100, 1080], [180, 1080]]), 'rgba(255,225,150,.06)', { dir: 90, group: 'b1', maxR: 30 });
   eye(R, 560, 540, .46, 'B');
   R.text('VISIONES OCULTAS', 1160, 545, '700 74px "Cormorant SC"', gold, { dir: 'edge', fallback: 10, maxR: 5, group: 'bt' });
-  R.text('Las visiones de Ana Catalina Emmerick', 1160, 610, 'italic 700 42px "Cormorant Garamond"', '#fff0c0', { dir: 'edge', fallback: 10, maxR: 3, group: 'bs' });
+  R.text('Misterios, visiones y lo que no se ve', 1160, 610, 'italic 700 42px "Cormorant Garamond"', '#fff0c0', { dir: 'edge', fallback: 10, maxR: 3, group: 'bs' });
   return pk(R, 802);
 }
 export const SHOTS = [
