@@ -1,47 +1,48 @@
 1
-00:00:01,500 --> 00:00:06,242
-En 1833 se publicó La
-dolorosa pasión de Nuestro
-Señor Jesucristo,
-
-2
-00:00:06,292 --> 00:00:08,566
-basada en las notas de
-Brentano.
-
-3
-00:00:08,616 --> 00:00:12,922
-Desde entonces se discute
-cuánto hay de ella y
-cuánto de él.
-
-4
-00:00:14,500 --> 00:00:16,868
+00:00:00,050 --> 00:00:02,418
 La Iglesia la declaró
 beata en 2004,
 
-5
-00:00:16,918 --> 00:00:20,025
+2
+00:00:02,468 --> 00:00:05,575
 por su vida y sus
 virtudes, no por esos
 libros.
 
-6
-00:00:20,075 --> 00:00:23,182
+3
+00:00:05,625 --> 00:00:08,732
 Ese mismo año, la película
 La Pasión de Cristo,
 
-7
-00:00:23,232 --> 00:00:24,122
+4
+00:00:08,782 --> 00:00:09,672
 de Mel Gibson,
 
-8
-00:00:24,172 --> 00:00:26,943
+5
+00:00:09,722 --> 00:00:12,493
 llevó esas páginas a
 millones de personas.
 
+6
+00:00:12,700 --> 00:00:17,442
+En 1833 se publicó La
+dolorosa pasión de Nuestro
+Señor Jesucristo,
+
+7
+00:00:17,492 --> 00:00:19,766
+basada en las notas de
+Brentano.
+
+8
+00:00:19,816 --> 00:00:24,122
+Desde entonces se discute
+cuánto hay de ella y
+cuánto de él.
+
 9
-00:00:28,500 --> 00:00:31,831
+00:00:24,250 --> 00:00:27,581
 Y todavía hoy hay quien se
 pregunta qué vio
 realmente.
+

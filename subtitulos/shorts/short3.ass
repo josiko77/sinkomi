@@ -12,11 +12,11 @@ Style: Default,DejaVu Serif,58,&H00FFFFFF,&H000000FF,&H00101010,&H80000000,-1,0,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:01.50,0:00:05.28,Default,,0,0,0,,En septiembre de 1818\Nllegó a su casa un\Nvisitante:
-Dialogue: 0,0:00:05.33,0:00:07.23,Default,,0,0,0,,el poeta Clemens Brentano.
-Dialogue: 0,0:00:07.29,0:00:10.47,Default,,0,0,0,,Venía buscando algo, y se\Nquedó cinco años.
-Dialogue: 0,0:00:12.00,0:00:17.28,Default,,0,0,0,,Cada día se sentaba junto\Na su cama y anotaba lo que\Nella le contaba de sus\Nvisiones.
-Dialogue: 0,0:00:17.33,0:00:19.16,Default,,0,0,0,,Ella lo llamaba: el\Nperegrino.
-Dialogue: 0,0:00:20.70,0:00:23.62,Default,,0,0,0,,Sin él, nada de esto\Nhabría llegado hasta\Nnosotros.
-Dialogue: 0,0:00:23.67,0:00:25.95,Default,,0,0,0,,Y con él nació también la\Ngran pregunta:
-Dialogue: 0,0:00:25.99,0:00:27.74,Default,,0,0,0,,qué es de ella, y qué es\Nde él.
+Dialogue: 0,0:00:00.05,0:00:02.97,Default,,0,0,0,,Sin él, nada de esto\Nhabría llegado hasta\Nnosotros.
+Dialogue: 0,0:00:03.10,0:00:06.88,Default,,0,0,0,,En septiembre de 1818\Nllegó a su casa un\Nvisitante:
+Dialogue: 0,0:00:06.93,0:00:08.83,Default,,0,0,0,,el poeta Clemens Brentano.
+Dialogue: 0,0:00:08.89,0:00:12.07,Default,,0,0,0,,Venía buscando algo, y se\Nquedó cinco años.
+Dialogue: 0,0:00:12.25,0:00:17.53,Default,,0,0,0,,Cada día se sentaba junto\Na su cama y anotaba lo que\Nella le contaba de sus\Nvisiones.
+Dialogue: 0,0:00:17.58,0:00:19.41,Default,,0,0,0,,Ella lo llamaba: el\Nperegrino.
+Dialogue: 0,0:00:19.62,0:00:21.90,Default,,0,0,0,,Y con él nació también la\Ngran pregunta:
+Dialogue: 0,0:00:21.94,0:00:23.69,Default,,0,0,0,,qué es de ella, y qué es\Nde él.

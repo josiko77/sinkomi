@@ -12,12 +12,12 @@ Style: Default,DejaVu Serif,58,&H00FFFFFF,&H000000FF,&H00101010,&H80000000,-1,0,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:01.50,0:00:06.24,Default,,0,0,0,,En 1833 se publicó La\Ndolorosa pasión de Nuestro\NSeñor Jesucristo,
-Dialogue: 0,0:00:06.29,0:00:08.56,Default,,0,0,0,,basada en las notas de\NBrentano.
-Dialogue: 0,0:00:08.62,0:00:12.93,Default,,0,0,0,,Desde entonces se discute\Ncuánto hay de ella y\Ncuánto de él.
-Dialogue: 0,0:00:14.50,0:00:16.87,Default,,0,0,0,,La Iglesia la declaró\Nbeata en 2004,
-Dialogue: 0,0:00:16.92,0:00:20.03,Default,,0,0,0,,por su vida y sus\Nvirtudes, no por esos\Nlibros.
-Dialogue: 0,0:00:20.08,0:00:23.19,Default,,0,0,0,,Ese mismo año, la película\NLa Pasión de Cristo,
-Dialogue: 0,0:00:23.23,0:00:24.12,Default,,0,0,0,,de Mel Gibson,
-Dialogue: 0,0:00:24.17,0:00:26.94,Default,,0,0,0,,llevó esas páginas a\Nmillones de personas.
-Dialogue: 0,0:00:28.50,0:00:31.83,Default,,0,0,0,,Y todavía hoy hay quien se\Npregunta qué vio\Nrealmente.
+Dialogue: 0,0:00:00.05,0:00:02.42,Default,,0,0,0,,La Iglesia la declaró\Nbeata en 2004,
+Dialogue: 0,0:00:02.47,0:00:05.58,Default,,0,0,0,,por su vida y sus\Nvirtudes, no por esos\Nlibros.
+Dialogue: 0,0:00:05.63,0:00:08.74,Default,,0,0,0,,Ese mismo año, la película\NLa Pasión de Cristo,
+Dialogue: 0,0:00:08.78,0:00:09.67,Default,,0,0,0,,de Mel Gibson,
+Dialogue: 0,0:00:09.72,0:00:12.49,Default,,0,0,0,,llevó esas páginas a\Nmillones de personas.
+Dialogue: 0,0:00:12.70,0:00:17.44,Default,,0,0,0,,En 1833 se publicó La\Ndolorosa pasión de Nuestro\NSeñor Jesucristo,
+Dialogue: 0,0:00:17.49,0:00:19.76,Default,,0,0,0,,basada en las notas de\NBrentano.
+Dialogue: 0,0:00:19.82,0:00:24.13,Default,,0,0,0,,Desde entonces se discute\Ncuánto hay de ella y\Ncuánto de él.
+Dialogue: 0,0:00:24.25,0:00:27.58,Default,,0,0,0,,Y todavía hoy hay quien se\Npregunta qué vio\Nrealmente.
