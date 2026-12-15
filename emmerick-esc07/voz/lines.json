@@ -1,0 +1,23 @@
+[
+{
+"id": "l1",
+"text": "El nueve de febrero de mil ochocientos veinticuatro, Ana Catalina Emmerick murió. Tenía cuarenta y nueve años, y llevaba más de diez en cama.",
+"voice": "em_alex",
+"speed": 0.88,
+"lang": "es"
+},
+{
+"id": "l2",
+"text": "Era invierno. La nieve cubría Dúlmen cuando la enterraron. Un entierro humilde, como había sido su vida.",
+"voice": "em_alex",
+"speed": 0.88,
+"lang": "es"
+},
+{
+"id": "l3",
+"text": "Pero su historia no terminó ahí.",
+"voice": "em_alex",
+"speed": 0.88,
+"lang": "es"
+}
+]
