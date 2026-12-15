@@ -1,6 +1,6 @@
 import { Ref, P, EL, lin, rad, lerp, W, H, pk, full } from './kit.js';
-export const DUR = 10, FINAL_FADE = 0.01;
-function thumb() {
+export const DUR = 14, FINAL_FADE = 0.01;
+function thumb(withText = true) {
   const R = new Ref(W, H, .75);
   full(R, rad(1380, 380, 20, 1500, [[0, '#ffe9a8'], [.18, '#e0a050'], [.45, '#5a3220'], [1, '#07050a']]), { dir: -6 });
   // haz de luz dorada desde arriba
@@ -15,6 +15,7 @@ function thumb() {
   R.line(c => { c.moveTo(1400, 540); c.quadraticCurveTo(1388, 600, 1410, 620); }, '#b88a6c', 7, { dir: 'edge', group: 'nose', maxR: 3 });
   // manos vendadas
   R.fill(EL(1250, 960, 190, 70, -.12), '#f2ead8', { dir: 0, group: 'h1', maxR: 10 }); R.fill(EL(1560, 960, 190, 70, .12), '#f2ead8', { dir: 0, group: 'h2', maxR: 10 });
+  if (withText) {
   // texto
   const gold = lin(0, 100, 0, 600, [[0, '#fff3d6'], [1, '#e2b266']]);
   R.text('ANA', 440, 270, '700 240px "Cormorant SC"', gold, { dir: 'edge', fallback: 10, maxR: 9, group: 'ta' });
@@ -22,6 +23,7 @@ function thumb() {
   R.text('EMMERICK', 440, 580, '700 134px "Cormorant SC"', gold, { dir: 'edge', fallback: 10, maxR: 8, group: 'tc' });
   R.text('LO VIO TODO', 440, 770, '700 110px "Cormorant SC"', '#ffffff', { dir: 'edge', fallback: 10, maxR: 6, group: 'td' });
   R.text('VISIONES OCULTAS', 440, 910, 'italic 600 64px "Cormorant Garamond"', '#f0d890', { dir: 'edge', fallback: 10, maxR: 5, group: 'te' });
+  }
   return pk(R, 777);
 }
-export const SHOTS = [{ id: 'thumb', from: 0, build: thumb, cam: k => [960, 540, 1.0] }];
+export const SHOTS = [{ id: 'thumb', from: 0, build: () => thumb(true), cam: k => [960, 540, 1.0] }, { id: 'face', from: 6, build: () => thumb(false), cam: k => [960, 540, 1.0] }];
