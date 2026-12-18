@@ -25,6 +25,11 @@ Este repositorio tiene dos cosas:
   - `shorts/`: los 8 Shorts (versión 2, con arranque en frío).
   - `subtitulos/`, las miniaturas `miniatura-a/b`, y `YOUTUBE.md` con títulos, descripciones, etiquetas y comentarios fijados.
 
+- **Juana de Arco** (mismo estilo cómic de papel): `juana-de-arco/`
+  - `GUION.md` (8 partes), `voz/`, `film/` (copia de la de Padre Pío + `jscenery.js` con castillo, estandarte, hoguera, mapa de Francia…), `juana-de-arco-completo.mp4` (4:55).
+  - `shorts/`: 8 Shorts con arranque en frío. `subtitulos/`, miniaturas `miniatura-a/b` y `YOUTUBE.md`.
+  - Para renderizar: `sh render_scene.sh <film abs> <NOMBRE.mp4>` (solo el nombre, sin ruta: se guarda dentro de la carpeta del film).
+
 ## Cómo se produce (siempre gratis)
 - Herramienta: **Lemo-Opuscar** (es lo que el usuario quiere). **En un chat o contenedor nuevo no está instalada: lo primero es instalarla, sin preguntar.** Ejecuta `sh instalar-lemo.sh` desde la raíz del repo: clona github.com/lemomo-ai/lemo-opuscar en `/root/lemo-opuscar` e instala las dependencias, incluidas la voz y la música (tarda unos minutos). Si está disponible la skill `lemo-opuscar:lemo-opuscar`, también sirve. Usa `LEMO_ANGLE=swiftshader`: no hay GPU.
 - **Estilo actual: cómic de papel recortado**, inspirado en el *Comic History* de la librería (nº 56) pero **dibujado en código, sin IA de pago**. Para un tema nuevo, copia `padre-pio/film/` y reutiliza:
