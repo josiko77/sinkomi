@@ -26,7 +26,7 @@ Este repositorio tiene dos cosas:
   - `subtitulos/`, las miniaturas `miniatura-a/b`, y `YOUTUBE.md` con títulos, descripciones, etiquetas y comentarios fijados.
 
 ## Cómo se produce (siempre gratis)
-- Herramienta: **Lemo-Opuscar** (es lo que el usuario quiere). En un contenedor nuevo, invoca la skill `lemo-opuscar:lemo-opuscar` para instalar la librería (queda en `/root/lemo-opuscar`). Usa `LEMO_ANGLE=swiftshader`: no hay GPU.
+- Herramienta: **Lemo-Opuscar** (es lo que el usuario quiere). **En un chat o contenedor nuevo no está instalada: lo primero es instalarla, sin preguntar.** Ejecuta `sh instalar-lemo.sh` desde la raíz del repo: clona github.com/lemomo-ai/lemo-opuscar en `/root/lemo-opuscar` e instala las dependencias, incluidas la voz y la música (tarda unos minutos). Si está disponible la skill `lemo-opuscar:lemo-opuscar`, también sirve. Usa `LEMO_ANGLE=swiftshader`: no hay GPU.
 - **Estilo actual: cómic de papel recortado**, inspirado en el *Comic History* de la librería (nº 56) pero **dibujado en código, sin IA de pago**. Para un tema nuevo, copia `padre-pio/film/` y reutiliza:
   - `lib.js`: papel, `card` (recorte con borde crema y sombra), `yearTag`, `slip`, `bubble`, `stamp`, `glow`…
   - `puppets.js`: muñecos `fig()` con los tipos fraile, médico, sacerdote, papa, cardenal, mujer, niño, campesino, piloto, soldado y ángel.
