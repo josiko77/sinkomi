@@ -2,6 +2,7 @@
 import { W, H, C, seg, ss, eio, hash, clamp } from './lib.js';
 import { SHOTS } from './shots.js';
 import { TL, DUR } from './tl.js';
+import { thumb } from './thumb.js';
 export { DUR };
 const M = 30, FR = 7; // margen de la viñeta y grosor del marco
 let cv, cx, VS = 1, pc = [], tex, table, S = [];
@@ -21,6 +22,8 @@ export async function setup(canvas) {
   for (let i = 0; i < 900; i++) { const x = Math.random() * w, y = Math.random() * h, a = Math.random() * 6.3, l = 6 + Math.random() * 22; tc.beginPath(); tc.moveTo(x, y); tc.quadraticCurveTo(x + Math.cos(a + 1) * l * .5, y + Math.sin(a + 1) * l * .5, x + Math.cos(a) * l, y + Math.sin(a) * l); tc.stroke(); }
   S = SHOTS.map((s, i) => ({ ...s, from: i === 0 ? 0 : TL[s.at][0] + (s.off || 0) - .35, first: s.part }));
   S.forEach((s, i) => s.to = i + 1 < S.length ? S[i + 1].from : DUR);
+  const TH = +new URLSearchParams(location.search).get('thumb');
+  if (TH) return () => { const c = cx; c.setTransform(VS, 0, 0, VS, 0, 0); thumb(c, TH); c.setTransform(1, 0, 0, 1, 0, 0); c.save(); c.globalCompositeOperation = 'multiply'; c.globalAlpha = .45; c.drawImage(tex, 0, 0); c.restore(); };
   return frame;
 }
 function panel(k, s, t) {
