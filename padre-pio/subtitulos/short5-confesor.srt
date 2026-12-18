@@ -1,72 +1,84 @@
 1
-00:00:00,100 --> 00:00:02,661
-Cuando por fin lo dejaron libre, la gente
+00:00:00,200 --> 00:00:02,675
+Este fraile te decía pecados que ni tú
 
 2
-00:00:02,711 --> 00:00:04,190
-empezó a llegar a miles.
+00:00:02,725 --> 00:00:03,406
+recordabas.
 
 3
-00:00:04,880 --> 00:00:07,416
-Padre Pío confesaba hasta 15 horas al día.
+00:00:03,910 --> 00:00:06,471
+Cuando por fin lo dejaron libre, la gente
 
 4
-00:00:07,466 --> 00:00:09,941
-Había que coger número, y la espera podía
+00:00:06,521 --> 00:00:08,000
+empezó a llegar a miles.
 
 5
-00:00:09,991 --> 00:00:12,158
-durar días. Y en aquel confesionario
+00:00:08,690 --> 00:00:11,226
+Padre Pío confesaba hasta 15 horas al día.
 
 6
-00:00:12,208 --> 00:00:13,575
-pasaban cosas extrañas.
+00:00:11,276 --> 00:00:13,751
+Había que coger número, y la espera podía
 
 7
-00:00:13,625 --> 00:00:16,099
-Muchos contaban que les recordaba pecados
+00:00:13,801 --> 00:00:15,968
+durar días. Y en aquel confesionario
 
 8
-00:00:16,149 --> 00:00:18,440
-que no habían dicho, pecados que ellos
+00:00:16,018 --> 00:00:17,385
+pasaban cosas extrañas.
 
 9
-00:00:18,490 --> 00:00:19,856
-mismos habían olvidado.
+00:00:17,435 --> 00:00:19,909
+Muchos contaban que les recordaba pecados
 
 10
-00:00:19,906 --> 00:00:22,381
-A otros los echaba a gritos, sin dejarles
+00:00:19,959 --> 00:00:22,250
+que no habían dicho, pecados que ellos
 
 11
-00:00:22,431 --> 00:00:24,475
-hablar, porque decía que no venían
+00:00:22,300 --> 00:00:23,666
+mismos habían olvidado.
 
 12
-00:00:24,525 --> 00:00:26,692
-arrepentidos. Más de uno volvió años
+00:00:23,716 --> 00:00:26,191
+A otros los echaba a gritos, sin dejarles
 
 13
-00:00:26,742 --> 00:00:27,800
-después, cambiado.
+00:00:26,241 --> 00:00:28,285
+hablar, porque decía que no venían
 
 14
-00:00:28,500 --> 00:00:30,242
-Y hay algo todavía más raro.
+00:00:28,335 --> 00:00:30,502
+arrepentidos. Más de uno volvió años
 
 15
-00:00:30,292 --> 00:00:32,803
-Personas de otros países juraban haberlo
+00:00:30,552 --> 00:00:31,610
+después, cambiado.
 
 16
-00:00:32,853 --> 00:00:35,491
-visto en sus casas, en hospitales, junto a
+00:00:32,310 --> 00:00:34,052
+Y hay algo todavía más raro.
 
 17
-00:00:35,541 --> 00:00:38,052
-soldados heridos. Pero él nunca salía de
+00:00:34,102 --> 00:00:36,613
+Personas de otros países juraban haberlo
 
 18
-00:00:38,102 --> 00:00:38,820
+00:00:36,663 --> 00:00:39,301
+visto en sus casas, en hospitales, junto a
+
+19
+00:00:39,351 --> 00:00:41,862
+soldados heridos. Pero él nunca salía de
+
+20
+00:00:41,912 --> 00:00:42,630
 su convento.
+
+21
+00:00:43,980 --> 00:00:46,210
+¿Tú qué crees? Te leo en los comentarios.
 

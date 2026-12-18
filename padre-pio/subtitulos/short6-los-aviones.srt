@@ -1,64 +1,80 @@
 1
-00:00:00,100 --> 00:00:02,363
-La historia más famosa ocurrió en la
+00:00:00,200 --> 00:00:02,604
+Unos pilotos de guerra juraron ver a este
 
 2
-00:00:02,413 --> 00:00:03,840
-Segunda Guerra Mundial.
+00:00:02,654 --> 00:00:04,639
+fraile en el cielo, delante de sus
 
 3
-00:00:04,540 --> 00:00:06,695
-Según cuentan, unos pilotos aliados
+00:00:04,689 --> 00:00:05,118
+aviones.
 
 4
-00:00:06,745 --> 00:00:09,277
-recibieron la orden de bombardear la zona
+00:00:05,620 --> 00:00:07,883
+La historia más famosa ocurrió en la
 
 5
-00:00:09,327 --> 00:00:10,789
-de San Giovanni Rotondo.
+00:00:07,933 --> 00:00:09,360
+Segunda Guerra Mundial.
 
 6
-00:00:10,839 --> 00:00:13,119
-Al acercarse, vieron en el cielo a un
+00:00:10,060 --> 00:00:12,215
+Según cuentan, unos pilotos aliados
 
 7
-00:00:13,169 --> 00:00:15,765
-fraile con los brazos abiertos, delante de
+00:00:12,265 --> 00:00:14,797
+recibieron la orden de bombardear la zona
 
 8
-00:00:15,815 --> 00:00:18,347
-sus aviones. Las bombas cayeron lejos, en
+00:00:14,847 --> 00:00:16,309
+de San Giovanni Rotondo.
 
 9
-00:00:18,397 --> 00:00:20,930
-el campo, y los aviones dieron la vuelta.
+00:00:16,359 --> 00:00:18,639
+Al acercarse, vieron en el cielo a un
 
 10
-00:00:21,630 --> 00:00:23,760
-Uno de aquellos pilotos, dicen, fue
+00:00:18,689 --> 00:00:21,285
+fraile con los brazos abiertos, delante de
 
 11
-00:00:23,810 --> 00:00:26,376
-después de la guerra al convento, buscando
+00:00:21,335 --> 00:00:23,867
+sus aviones. Las bombas cayeron lejos, en
 
 12
-00:00:26,426 --> 00:00:27,621
-al fraile del cielo.
+00:00:23,917 --> 00:00:26,450
+el campo, y los aviones dieron la vuelta.
 
 13
-00:00:27,671 --> 00:00:29,490
-Y lo reconoció: era Padre Pío.
+00:00:27,150 --> 00:00:29,280
+Uno de aquellos pilotos, dicen, fue
 
 14
-00:00:30,190 --> 00:00:32,735
-No existe ningún documento militar que lo
+00:00:29,330 --> 00:00:31,896
+después de la guerra al convento, buscando
 
 15
-00:00:32,785 --> 00:00:35,141
-confirme. Pero en el pueblo todavía lo
+00:00:31,946 --> 00:00:33,141
+al fraile del cielo.
 
 16
-00:00:35,191 --> 00:00:36,660
+00:00:33,191 --> 00:00:35,010
+Y lo reconoció: era Padre Pío.
+
+17
+00:00:35,710 --> 00:00:38,255
+No existe ningún documento militar que lo
+
+18
+00:00:38,305 --> 00:00:40,661
+confirme. Pero en el pueblo todavía lo
+
+19
+00:00:40,711 --> 00:00:42,180
 cuentan como un milagro.
+
+20
+00:00:43,530 --> 00:00:45,760
+¿Tú qué crees? Te leo en los comentarios.
 

@@ -8,26 +8,30 @@ YCbCr Matrix: None
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,DejaVu Serif,58,&H00FFFFFF,&H000000FF,&H00101010,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,2,70,70,430,1
+Style: Default,DejaVu Serif,60,&H00FFFFFF,&H000000FF,&H00101010,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,2,70,70,430,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.10,0:00:03.67,Default,,0,0,0,,El 22 de septiembre de 1968, Padre Pío
-Dialogue: 0,0:00:03.72,0:00:05.57,Default,,0,0,0,,dijo su última misa.
-Dialogue: 0,0:00:05.62,0:00:09.00,Default,,0,0,0,,Al día siguiente murió, con 81 años.
-Dialogue: 0,0:00:09.71,0:00:12.29,Default,,0,0,0,,Y entonces pasó lo más extraño de todo.
-Dialogue: 0,0:00:12.34,0:00:14.72,Default,,0,0,0,,Las llagas que había llevado durante
-Dialogue: 0,0:00:14.77,0:00:17.08,Default,,0,0,0,,cincuenta años habían desaparecido.
-Dialogue: 0,0:00:17.13,0:00:18.83,Default,,0,0,0,,Ni heridas, ni cicatrices.
-Dialogue: 0,0:00:18.88,0:00:19.91,Default,,0,0,0,,La piel, limpia.
-Dialogue: 0,0:00:20.61,0:00:23.32,Default,,0,0,0,,Sus críticos dicen que todo fue un engaño,
-Dialogue: 0,0:00:23.37,0:00:25.81,Default,,0,0,0,,y recuerdan que pidió en secreto ácido
-Dialogue: 0,0:00:25.86,0:00:27.52,Default,,0,0,0,,fénico a una farmacéutica.
-Dialogue: 0,0:00:27.56,0:00:29.94,Default,,0,0,0,,Sus defensores responden que era para
-Dialogue: 0,0:00:29.99,0:00:31.58,Default,,0,0,0,,desinfectar jeringuillas.
-Dialogue: 0,0:00:32.28,0:00:34.84,Default,,0,0,0,,En 2002, la Iglesia lo declaró santo.
-Dialogue: 0,0:00:34.89,0:00:37.59,Default,,0,0,0,,Hoy su cuerpo se expone en San Giovanni
-Dialogue: 0,0:00:37.63,0:00:40.54,Default,,0,0,0,,Rotondo, y millones de personas lo visitan
-Dialogue: 0,0:00:40.59,0:00:41.17,Default,,0,0,0,,cada año.
-Dialogue: 0,0:00:41.87,0:00:43.23,Default,,0,0,0,,¿Fraude, o milagro?
-Dialogue: 0,0:00:43.28,0:00:44.05,Default,,0,0,0,,Tú decides.
+Dialogue: 0,0:00:00.20,0:00:02.13,Default,,0,0,0,,Durante cincuenta años sangró.
+Dialogue: 0,0:00:02.18,0:00:04.63,Default,,0,0,0,,Pero cuando murió, pasó algo que nadie
+Dialogue: 0,0:00:04.68,0:00:05.22,Default,,0,0,0,,esperaba.
+Dialogue: 0,0:00:05.72,0:00:09.29,Default,,0,0,0,,El 22 de septiembre de 1968, Padre Pío
+Dialogue: 0,0:00:09.34,0:00:11.19,Default,,0,0,0,,dijo su última misa.
+Dialogue: 0,0:00:11.24,0:00:14.62,Default,,0,0,0,,Al día siguiente murió, con 81 años.
+Dialogue: 0,0:00:15.33,0:00:17.91,Default,,0,0,0,,Y entonces pasó lo más extraño de todo.
+Dialogue: 0,0:00:17.96,0:00:20.34,Default,,0,0,0,,Las llagas que había llevado durante
+Dialogue: 0,0:00:20.39,0:00:22.70,Default,,0,0,0,,cincuenta años habían desaparecido.
+Dialogue: 0,0:00:22.75,0:00:24.45,Default,,0,0,0,,Ni heridas, ni cicatrices.
+Dialogue: 0,0:00:24.50,0:00:25.53,Default,,0,0,0,,La piel, limpia.
+Dialogue: 0,0:00:26.23,0:00:28.94,Default,,0,0,0,,Sus críticos dicen que todo fue un engaño,
+Dialogue: 0,0:00:28.99,0:00:31.43,Default,,0,0,0,,y recuerdan que pidió en secreto ácido
+Dialogue: 0,0:00:31.48,0:00:33.14,Default,,0,0,0,,fénico a una farmacéutica.
+Dialogue: 0,0:00:33.18,0:00:35.56,Default,,0,0,0,,Sus defensores responden que era para
+Dialogue: 0,0:00:35.61,0:00:37.20,Default,,0,0,0,,desinfectar jeringuillas.
+Dialogue: 0,0:00:37.90,0:00:40.46,Default,,0,0,0,,En 2002, la Iglesia lo declaró santo.
+Dialogue: 0,0:00:40.51,0:00:43.21,Default,,0,0,0,,Hoy su cuerpo se expone en San Giovanni
+Dialogue: 0,0:00:43.25,0:00:46.16,Default,,0,0,0,,Rotondo, y millones de personas lo visitan
+Dialogue: 0,0:00:46.21,0:00:46.79,Default,,0,0,0,,cada año.
+Dialogue: 0,0:00:47.49,0:00:48.85,Default,,0,0,0,,¿Fraude, o milagro?
+Dialogue: 0,0:00:48.90,0:00:49.67,Default,,0,0,0,,Tú decides.
+Dialogue: 0,0:00:51.02,0:00:52.84,Default,,0,0,0,,Escríbelo en los comentarios.

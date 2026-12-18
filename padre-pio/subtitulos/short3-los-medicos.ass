@@ -8,24 +8,29 @@ YCbCr Matrix: None
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,DejaVu Serif,58,&H00FFFFFF,&H000000FF,&H00101010,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,2,70,70,430,1
+Style: Default,DejaVu Serif,60,&H00FFFFFF,&H000000FF,&H00101010,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,2,70,70,430,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.10,0:00:02.30,Default,,0,0,0,,La noticia corrió por toda Italia, y
-Dialogue: 0,0:00:02.35,0:00:03.61,Default,,0,0,0,,llegaron los médicos.
-Dialogue: 0,0:00:04.30,0:00:06.60,Default,,0,0,0,,El primero, Luigi Romanelli, lo examinó
-Dialogue: 0,0:00:06.65,0:00:08.77,Default,,0,0,0,,varias veces y escribió que aquellas
-Dialogue: 0,0:00:08.82,0:00:10.58,Default,,0,0,0,,heridas no tenían explicación.
-Dialogue: 0,0:00:10.63,0:00:12.93,Default,,0,0,0,,Después vino Amico Bignami, un profesor
-Dialogue: 0,0:00:12.98,0:00:15.04,Default,,0,0,0,,escéptico, convencido de que se las
-Dialogue: 0,0:00:15.09,0:00:17.27,Default,,0,0,0,,provocaba él mismo con algún producto
-Dialogue: 0,0:00:17.32,0:00:19.74,Default,,0,0,0,,químico. Le vendaron las manos y sellaron
-Dialogue: 0,0:00:19.79,0:00:22.09,Default,,0,0,0,,los vendajes para que nadie los tocara.
-Dialogue: 0,0:00:22.14,0:00:24.26,Default,,0,0,0,,Ocho días después, al quitarlos, las
-Dialogue: 0,0:00:24.31,0:00:26.25,Default,,0,0,0,,heridas seguían igual, sangrando.
-Dialogue: 0,0:00:26.95,0:00:29.71,Default,,0,0,0,,Un tercer médico, Giorgio Festa, notó algo
-Dialogue: 0,0:00:29.76,0:00:31.99,Default,,0,0,0,,todavía más raro: las llagas no se
-Dialogue: 0,0:00:32.04,0:00:34.33,Default,,0,0,0,,infectaban, y tampoco cicatrizaban.
-Dialogue: 0,0:00:34.38,0:00:36.81,Default,,0,0,0,,Así siguieron durante cincuenta años.
-Dialogue: 0,0:00:36.86,0:00:38.89,Default,,0,0,0,,Ninguna herida normal hace eso.
+Dialogue: 0,0:00:00.20,0:00:02.70,Default,,0,0,0,,Los médicos le sellaron las heridas para
+Dialogue: 0,0:00:02.75,0:00:03.91,Default,,0,0,0,,descubrir el truco.
+Dialogue: 0,0:00:03.96,0:00:05.82,Default,,0,0,0,,Ocho días después, mira lo que
+Dialogue: 0,0:00:05.88,0:00:06.60,Default,,0,0,0,,encontraron.
+Dialogue: 0,0:00:07.09,0:00:09.29,Default,,0,0,0,,La noticia corrió por toda Italia, y
+Dialogue: 0,0:00:09.34,0:00:10.60,Default,,0,0,0,,llegaron los médicos.
+Dialogue: 0,0:00:11.29,0:00:13.59,Default,,0,0,0,,El primero, Luigi Romanelli, lo examinó
+Dialogue: 0,0:00:13.64,0:00:15.76,Default,,0,0,0,,varias veces y escribió que aquellas
+Dialogue: 0,0:00:15.81,0:00:17.57,Default,,0,0,0,,heridas no tenían explicación.
+Dialogue: 0,0:00:17.62,0:00:19.92,Default,,0,0,0,,Después vino Amico Bignami, un profesor
+Dialogue: 0,0:00:19.97,0:00:22.03,Default,,0,0,0,,escéptico, convencido de que se las
+Dialogue: 0,0:00:22.08,0:00:24.26,Default,,0,0,0,,provocaba él mismo con algún producto
+Dialogue: 0,0:00:24.31,0:00:26.73,Default,,0,0,0,,químico. Le vendaron las manos y sellaron
+Dialogue: 0,0:00:26.78,0:00:29.08,Default,,0,0,0,,los vendajes para que nadie los tocara.
+Dialogue: 0,0:00:29.13,0:00:31.25,Default,,0,0,0,,Ocho días después, al quitarlos, las
+Dialogue: 0,0:00:31.30,0:00:33.24,Default,,0,0,0,,heridas seguían igual, sangrando.
+Dialogue: 0,0:00:33.94,0:00:36.70,Default,,0,0,0,,Un tercer médico, Giorgio Festa, notó algo
+Dialogue: 0,0:00:36.75,0:00:38.98,Default,,0,0,0,,todavía más raro: las llagas no se
+Dialogue: 0,0:00:39.03,0:00:41.32,Default,,0,0,0,,infectaban, y tampoco cicatrizaban.
+Dialogue: 0,0:00:41.37,0:00:43.80,Default,,0,0,0,,Así siguieron durante cincuenta años.
+Dialogue: 0,0:00:43.85,0:00:45.88,Default,,0,0,0,,Ninguna herida normal hace eso.
+Dialogue: 0,0:00:47.22,0:00:49.45,Default,,0,0,0,,¿Tú qué crees? Te leo en los comentarios.

@@ -1,68 +1,80 @@
 1
-00:00:00,100 --> 00:00:02,979
-En 1947, un joven sacerdote polaco fue a
+00:00:00,200 --> 00:00:02,714
+Cuentan que este fraile adivinó quién
 
 2
-00:00:03,029 --> 00:00:05,543
-confesarse con él. Se llamaba Karol
+00:00:02,764 --> 00:00:03,476
+sería papa.
 
 3
-00:00:05,593 --> 00:00:08,472
-Wojtyła. Cuenta la leyenda que Padre Pío
+00:00:03,980 --> 00:00:06,859
+En 1947, un joven sacerdote polaco fue a
 
 4
-00:00:08,522 --> 00:00:11,475
-le dijo que un día llegaría a lo más alto
+00:00:06,909 --> 00:00:09,423
+confesarse con él. Se llamaba Karol
 
 5
-00:00:11,525 --> 00:00:12,500
-de la Iglesia.
+00:00:09,473 --> 00:00:12,352
+Wojtyła. Cuenta la leyenda que Padre Pío
 
 6
-00:00:13,200 --> 00:00:15,728
-Quince años después, Wojtyła, ya obispo,
+00:00:12,402 --> 00:00:15,355
+le dijo que un día llegaría a lo más alto
 
 7
-00:00:15,778 --> 00:00:17,661
-le escribió una carta urgente.
+00:00:15,405 --> 00:00:16,380
+de la Iglesia.
 
 8
-00:00:17,711 --> 00:00:20,303
-Una amiga suya, Wanda Półtawska, madre de
+00:00:17,080 --> 00:00:19,608
+Quince años después, Wojtyła, ya obispo,
 
 9
-00:00:20,353 --> 00:00:22,752
-cuatro hijas, tenía cáncer y la iban a
+00:00:19,658 --> 00:00:21,541
+le escribió una carta urgente.
 
 10
-00:00:22,802 --> 00:00:25,137
-operar. Le pedía que rezara por ella.
+00:00:21,591 --> 00:00:24,183
+Una amiga suya, Wanda Półtawska, madre de
 
 11
-00:00:25,187 --> 00:00:27,457
-Once días más tarde le escribió otra
+00:00:24,233 --> 00:00:26,632
+cuatro hijas, tenía cáncer y la iban a
 
 12
-00:00:27,507 --> 00:00:29,906
-carta: la operación ya no hacía falta.
+00:00:26,682 --> 00:00:29,017
+operar. Le pedía que rezara por ella.
 
 13
-00:00:29,956 --> 00:00:31,710
-El tumor había desaparecido.
+00:00:29,067 --> 00:00:31,337
+Once días más tarde le escribió otra
 
 14
-00:00:32,410 --> 00:00:35,651
-En 1978, aquel sacerdote fue elegido papa:
+00:00:31,387 --> 00:00:33,786
+carta: la operación ya no hacía falta.
 
 15
-00:00:35,701 --> 00:00:37,140
-Juan Pablo Segundo.
+00:00:33,836 --> 00:00:35,590
+El tumor había desaparecido.
 
 16
-00:00:37,190 --> 00:00:40,039
-Y fue él quien, años después, declaró
+00:00:36,290 --> 00:00:39,531
+En 1978, aquel sacerdote fue elegido papa:
 
 17
-00:00:40,089 --> 00:00:41,450
+00:00:39,581 --> 00:00:41,020
+Juan Pablo Segundo.
+
+18
+00:00:41,070 --> 00:00:43,919
+Y fue él quien, años después, declaró
+
+19
+00:00:43,969 --> 00:00:45,330
 santo a Padre Pío.
+
+20
+00:00:46,680 --> 00:00:48,910
+¿Tú qué crees? Te leo en los comentarios.
 

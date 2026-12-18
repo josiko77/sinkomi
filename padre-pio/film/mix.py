@@ -54,4 +54,6 @@ fade = np.clip((DUR - np.arange(len(buf)) / SR) / 1.8, 0, 1)[:, None]
 mix = (music * .75 * duck[:, None] + buf) * fade + voice
 mix = np.stack([limit(mix[:, c].astype(np.float64), .92) for c in range(2)], 1).astype(np.float32)
 os.makedirs(os.path.join(HERE, 'out'), exist_ok=True); sf.write(os.path.join(HERE, 'out', 'mix.wav'), mix, SR)
+mus = np.stack([limit(((music * .75 + buf) * fade)[:, c].astype(np.float64), .92) for c in range(2)], 1).astype(np.float32)
+sf.write(os.path.join(HERE, 'out', 'music.wav'), mus, SR)
 print('mix', len(mix) / SR, 's peak', float(np.abs(mix).max()))

@@ -8,23 +8,27 @@ YCbCr Matrix: None
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,DejaVu Serif,58,&H00FFFFFF,&H000000FF,&H00101010,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,2,70,70,430,1
+Style: Default,DejaVu Serif,60,&H00FFFFFF,&H000000FF,&H00101010,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,2,70,70,430,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.10,0:00:02.36,Default,,0,0,0,,La historia más famosa ocurrió en la
-Dialogue: 0,0:00:02.41,0:00:03.84,Default,,0,0,0,,Segunda Guerra Mundial.
-Dialogue: 0,0:00:04.54,0:00:06.70,Default,,0,0,0,,Según cuentan, unos pilotos aliados
-Dialogue: 0,0:00:06.75,0:00:09.28,Default,,0,0,0,,recibieron la orden de bombardear la zona
-Dialogue: 0,0:00:09.33,0:00:10.79,Default,,0,0,0,,de San Giovanni Rotondo.
-Dialogue: 0,0:00:10.84,0:00:13.12,Default,,0,0,0,,Al acercarse, vieron en el cielo a un
-Dialogue: 0,0:00:13.17,0:00:15.77,Default,,0,0,0,,fraile con los brazos abiertos, delante de
-Dialogue: 0,0:00:15.82,0:00:18.35,Default,,0,0,0,,sus aviones. Las bombas cayeron lejos, en
-Dialogue: 0,0:00:18.40,0:00:20.93,Default,,0,0,0,,el campo, y los aviones dieron la vuelta.
-Dialogue: 0,0:00:21.63,0:00:23.76,Default,,0,0,0,,Uno de aquellos pilotos, dicen, fue
-Dialogue: 0,0:00:23.81,0:00:26.38,Default,,0,0,0,,después de la guerra al convento, buscando
-Dialogue: 0,0:00:26.43,0:00:27.63,Default,,0,0,0,,al fraile del cielo.
-Dialogue: 0,0:00:27.67,0:00:29.49,Default,,0,0,0,,Y lo reconoció: era Padre Pío.
-Dialogue: 0,0:00:30.19,0:00:32.74,Default,,0,0,0,,No existe ningún documento militar que lo
-Dialogue: 0,0:00:32.79,0:00:35.15,Default,,0,0,0,,confirme. Pero en el pueblo todavía lo
-Dialogue: 0,0:00:35.19,0:00:36.66,Default,,0,0,0,,cuentan como un milagro.
+Dialogue: 0,0:00:00.20,0:00:02.60,Default,,0,0,0,,Unos pilotos de guerra juraron ver a este
+Dialogue: 0,0:00:02.65,0:00:04.64,Default,,0,0,0,,fraile en el cielo, delante de sus
+Dialogue: 0,0:00:04.69,0:00:05.12,Default,,0,0,0,,aviones.
+Dialogue: 0,0:00:05.62,0:00:07.88,Default,,0,0,0,,La historia más famosa ocurrió en la
+Dialogue: 0,0:00:07.93,0:00:09.36,Default,,0,0,0,,Segunda Guerra Mundial.
+Dialogue: 0,0:00:10.06,0:00:12.22,Default,,0,0,0,,Según cuentan, unos pilotos aliados
+Dialogue: 0,0:00:12.27,0:00:14.80,Default,,0,0,0,,recibieron la orden de bombardear la zona
+Dialogue: 0,0:00:14.85,0:00:16.31,Default,,0,0,0,,de San Giovanni Rotondo.
+Dialogue: 0,0:00:16.36,0:00:18.64,Default,,0,0,0,,Al acercarse, vieron en el cielo a un
+Dialogue: 0,0:00:18.69,0:00:21.29,Default,,0,0,0,,fraile con los brazos abiertos, delante de
+Dialogue: 0,0:00:21.34,0:00:23.87,Default,,0,0,0,,sus aviones. Las bombas cayeron lejos, en
+Dialogue: 0,0:00:23.92,0:00:26.45,Default,,0,0,0,,el campo, y los aviones dieron la vuelta.
+Dialogue: 0,0:00:27.15,0:00:29.28,Default,,0,0,0,,Uno de aquellos pilotos, dicen, fue
+Dialogue: 0,0:00:29.33,0:00:31.90,Default,,0,0,0,,después de la guerra al convento, buscando
+Dialogue: 0,0:00:31.95,0:00:33.15,Default,,0,0,0,,al fraile del cielo.
+Dialogue: 0,0:00:33.19,0:00:35.01,Default,,0,0,0,,Y lo reconoció: era Padre Pío.
+Dialogue: 0,0:00:35.71,0:00:38.26,Default,,0,0,0,,No existe ningún documento militar que lo
+Dialogue: 0,0:00:38.31,0:00:40.67,Default,,0,0,0,,confirme. Pero en el pueblo todavía lo
+Dialogue: 0,0:00:40.71,0:00:42.18,Default,,0,0,0,,cuentan como un milagro.
+Dialogue: 0,0:00:43.53,0:00:45.76,Default,,0,0,0,,¿Tú qué crees? Te leo en los comentarios.
