@@ -14,6 +14,7 @@ Este repositorio tiene dos cosas:
 ## El canal
 - **Visiones Ocultas** (YouTube `@visiones_ocultas-v4q`). Lema: *"Misterios, visiones y lo que no se ve"*. Cada tema es un personaje o un misterio; el canal no es de un solo personaje.
 - Instagram: **@visionesocultas_**, publicado con **Metricool** (marca VISIONES_OCULTAS, zona horaria Europe/Madrid). Los Reels se programan con `isAiGenerated: true`, `showReelOnFeed: true`, una pregunta en `firstCommentText` y una descripción que empiece por el nombre, un gancho, una llamada a guardar o compartir y 5 hashtags. Para subir el vídeo, usa la URL raw pública de GitHub del archivo en la rama de trabajo.
+- **Regla de publicación (orden del usuario): cada Reel se publica dos veces, como Reel de prueba y como Reel normal.** Primero se programa el **Reel de prueba** (`instagramData.type: "TRIAL_REEL"`, solo lo ve gente que no sigue la cuenta) y 30 minutos después el mismo vídeo como **Reel normal** (`type: "REEL"`). Mismo texto y misma pregunta en los dos. Esto duplica las publicaciones: antes de programar, comprueba el límite de la cuenta de Metricool (el 19-12-2026 falló con «You have reached your Metricool account limit») y avisa al usuario si no caben.
 - Lo que funciona según sus estadísticas: el **nombre del personaje al principio del título**, un gancho en el primer segundo, y preguntas que provoquen comentarios (los primeros Shorts tuvieron 0 comentarios).
 
 ## Temas hechos
