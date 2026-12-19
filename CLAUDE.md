@@ -31,6 +31,11 @@ Este repositorio tiene dos cosas:
   - `shorts/`: 8 Shorts con arranque en frío. `subtitulos/`, miniaturas `miniatura-a/b` y `YOUTUBE.md`.
   - Para renderizar: `sh render_scene.sh <film abs> <NOMBRE.mp4>` (solo el nombre, sin ruta: se guarda dentro de la carpeta del film).
 
+- **Baba Vanga** (mismo estilo cómic de papel): `baba-vanga/`
+  - `GUION.md` (6 partes, cada parte es un Short; datos «según cuentan», casi nada está documentado), `voz/`, `film/` (copia de la de Juana + `bscenery.js`), `baba-vanga-completo.mp4` (5:25).
+  - `shorts/`: 6 Shorts con arranque en frío (~60 s). `subtitulos/`, miniaturas `miniatura-a/b` y `YOUTUBE.md`.
+  - Ojo: `mix.py` tarda unos 5 min y `render_scene.sh` otros 6; lanza cada uno por separado y con tiempo suficiente.
+
 ## Cómo se produce (siempre gratis)
 - Herramienta: **Lemo-Opuscar** (es lo que el usuario quiere). **En un chat o contenedor nuevo no está instalada: lo primero es instalarla, sin preguntar.** Ejecuta `sh instalar-lemo.sh` desde la raíz del repo: clona github.com/lemomo-ai/lemo-opuscar en `/root/lemo-opuscar` e instala las dependencias, incluidas la voz y la música (tarda unos minutos). Si está disponible la skill `lemo-opuscar:lemo-opuscar`, también sirve. Usa `LEMO_ANGLE=swiftshader`: no hay GPU.
 - **Estilo actual: cómic de papel recortado**, inspirado en el *Comic History* de la librería (nº 56) pero **dibujado en código, sin IA de pago**. Para un tema nuevo, copia `padre-pio/film/` y reutiliza:
