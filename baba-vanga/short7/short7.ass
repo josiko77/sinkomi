@@ -12,20 +12,16 @@ Style: Default,DejaVu Serif,60,&H00FFFFFF,&H000000FF,&H00101010,&H80000000,-1,0,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.90,0:00:03.48,Default,,0,0,0,,Dicen que Baba Vanga anunció cosas
-Dialogue: 0,0:00:03.53,0:00:05.03,Default,,0,0,0,,muy raras para 2027.
-Dialogue: 0,0:00:05.08,0:00:06.58,Default,,0,0,0,,Pero hay un detalle.
-Dialogue: 0,0:00:08.78,0:00:11.04,Default,,0,0,0,,Esto es lo que circula por internet:
-Dialogue: 0,0:00:11.09,0:00:12.96,Default,,0,0,0,,una enfermedad misteriosa o un
-Dialogue: 0,0:00:13.01,0:00:14.82,Default,,0,0,0,,experimento que daría poderes
-Dialogue: 0,0:00:14.87,0:00:17.06,Default,,0,0,0,,sobrehumanos a algunas personas, un
-Dialogue: 0,0:00:17.11,0:00:19.37,Default,,0,0,0,,cambio de poder en Rusia, una crisis
-Dialogue: 0,0:00:19.42,0:00:21.68,Default,,0,0,0,,económica y una gran subida del oro.
-Dialogue: 0,0:00:22.38,0:00:25.01,Default,,0,0,0,,Ahora, el detalle. Baba Vanga murió
-Dialogue: 0,0:00:25.06,0:00:27.38,Default,,0,0,0,,en 1996 y no dejó nada escrito.
-Dialogue: 0,0:00:27.43,0:00:29.60,Default,,0,0,0,,Esas listas las cuentan otras
-Dialogue: 0,0:00:29.65,0:00:32.12,Default,,0,0,0,,personas, y cada versión dice una
-Dialogue: 0,0:00:32.17,0:00:34.87,Default,,0,0,0,,cosa distinta. No hay ninguna prueba
-Dialogue: 0,0:00:34.92,0:00:37.55,Default,,0,0,0,,de que ella dijera algo sobre 2027.
-Dialogue: 0,0:00:39.75,0:00:41.68,Default,,0,0,0,,¿Verdad o leyenda? Te leo en los
-Dialogue: 0,0:00:41.73,0:00:42.42,Default,,0,0,0,,comentarios.
+Dialogue: 0,0:00:00.90,0:00:02.17,Default,,0,0,0,,Dos mil veintisiete.
+Dialogue: 0,0:00:02.22,0:00:04.01,Default,,0,0,0,,Dicen que Baba Vanga vio una
+Dialogue: 0,0:00:04.06,0:00:05.85,Default,,0,0,0,,enfermedad que nadie conoce.
+Dialogue: 0,0:00:08.05,0:00:10.35,Default,,0,0,0,,Y no es lo único. Un cambio de poder
+Dialogue: 0,0:00:10.40,0:00:12.38,Default,,0,0,0,,en Rusia. Una crisis económica.
+Dialogue: 0,0:00:12.43,0:00:14.14,Default,,0,0,0,,Y una subida del oro que lo
+Dialogue: 0,0:00:14.19,0:00:15.12,Default,,0,0,0,,cambiaría todo.
+Dialogue: 0,0:00:15.82,0:00:18.20,Default,,0,0,0,,Pero espera. Baba Vanga murió en
+Dialogue: 0,0:00:18.25,0:00:20.41,Default,,0,0,0,,1996, y no dejó nada escrito.
+Dialogue: 0,0:00:20.46,0:00:22.92,Default,,0,0,0,,Todo esto lo cuenta otra gente, y
+Dialogue: 0,0:00:22.97,0:00:24.82,Default,,0,0,0,,cada versión es distinta.
+Dialogue: 0,0:00:27.02,0:00:28.69,Default,,0,0,0,,¿Tú te lo crees? Te leo en los
+Dialogue: 0,0:00:28.74,0:00:29.38,Default,,0,0,0,,comentarios.

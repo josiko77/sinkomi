@@ -25,7 +25,7 @@ with open('short7.srt', 'w') as f:
 subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', 'short7.srt', 'short7.ass'], check=True)
 S = open('short7.ass').read(); S = re.sub(r'PlayResX:.*', 'PlayResX: 1080', S); S = re.sub(r'PlayResY:.*', 'PlayResY: 1920', S)
 S = re.sub(r'Style: Default,.*', 'Style: Default,DejaVu Serif,60,&H00FFFFFF,&H000000FF,&H00101010,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,2,70,70,430,1', S); open('short7.ass', 'w').write(S)
-tot = 45.72 - 1.9
+tot = 32.68 - 1.9
 fc = ("[0:v]trim=0:%.2f,setpts=PTS-STARTPTS,split[x][y];[x]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=40[bg];"
       "[y]crop=1720:1080:100:0,scale=1080:-2[fg];[bg][fg]overlay=0:(H-h)/2[o];"
       "[o]drawtext=fontfile=%s:text='BABA VANGA':fontcolor=0xE8C770:fontsize=64:borderw=7:bordercolor=black:x=(w-text_w)/2:y=270:enable='lt(t,6)',"

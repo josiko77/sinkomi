@@ -75,38 +75,10 @@ necesitamos que alguien nos diga qué va a
 pasar.
 
 20
-00:00:41,140 --> 00:00:43,380
-Quizá nunca sepamos qué vio realmente
-
-21
-00:00:43,430 --> 00:00:44,927
-aquella niña en el campo.
-
-22
-00:00:44,977 --> 00:00:46,164
-Pero algo es seguro:
-
-23
-00:00:46,214 --> 00:00:48,702
-más de treinta años después de su muerte,
-
-24
-00:00:48,752 --> 00:00:51,301
-seguimos preguntándonos qué dijo, y qué no
-
-25
-00:00:51,351 --> 00:00:53,776
-dijo, la mujer ciega que veía el futuro.
-
-26
-00:00:53,826 --> 00:00:54,890
-¿Verdad o leyenda?
-
-27
-00:00:56,240 --> 00:00:58,170
+00:00:41,790 --> 00:00:43,720
 ¿Verdad o leyenda? Te leo en los
 
-28
-00:00:58,220 --> 00:00:58,913
+21
+00:00:43,770 --> 00:00:44,463
 comentarios.
 
