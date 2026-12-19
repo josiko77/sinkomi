@@ -1,0 +1,51 @@
+[
+{
+"id": "h2",
+"text": "Decía que veía a los muertos. Y las madres hacían cola para preguntarle.",
+"voice": "em_alex",
+"speed": 0.88,
+"lang": "es"
+},
+{
+"id": "h3",
+"text": "Cuentan que el zar fue a verla. Poco después, murió de repente.",
+"voice": "em_alex",
+"speed": 0.88,
+"lang": "es"
+},
+{
+"id": "h4",
+"text": "Dicen que predijo el hundimiento del Kursk. Pero hay un problema.",
+"voice": "em_alex",
+"speed": 0.88,
+"lang": "es"
+},
+{
+"id": "h5",
+"text": "Cuentan que anunció la fecha exacta de su muerte. Y se cumplió.",
+"voice": "em_alex",
+"speed": 0.88,
+"lang": "es"
+},
+{
+"id": "h6",
+"text": "Dicen que el mundo acabará en el año cinco mil setenta y nueve.",
+"voice": "em_alex",
+"speed": 0.88,
+"lang": "es"
+},
+{
+"id": "o1",
+"text": "¿Tú qué crees? Te leo en los comentarios.",
+"voice": "em_alex",
+"speed": 0.88,
+"lang": "es"
+},
+{
+"id": "o2",
+"text": "¿Verdad o leyenda? Te leo en los comentarios.",
+"voice": "em_alex",
+"speed": 0.88,
+"lang": "es"
+}
+]
