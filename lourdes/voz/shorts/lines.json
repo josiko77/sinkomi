@@ -1,0 +1,51 @@
+[
+ {
+  "id": "h2",
+  "text": "Una niña juraba ver a una señora. Y la policía la interrogó una y otra vez.",
+  "voice": "em_alex",
+  "speed": 0.88,
+  "lang": "es"
+ },
+ {
+  "id": "h3",
+  "text": "La señora le dijo que bebiera de una fuente que no existía.",
+  "voice": "em_alex",
+  "speed": 0.88,
+  "lang": "es"
+ },
+ {
+  "id": "h4",
+  "text": "Una niña que no sabía leer dijo una frase que ni el párroco esperaba.",
+  "voice": "em_alex",
+  "speed": 0.88,
+  "lang": "es"
+ },
+ {
+  "id": "h5",
+  "text": "Más de siete mil curaciones declaradas. Solo unas setenta reconocidas.",
+  "voice": "em_alex",
+  "speed": 0.88,
+  "lang": "es"
+ },
+ {
+  "id": "h6",
+  "text": "Nunca quiso fama. Y se escondió en un convento.",
+  "voice": "em_alex",
+  "speed": 0.88,
+  "lang": "es"
+ },
+ {
+  "id": "o1",
+  "text": "¿Tú qué crees? Te leo en los comentarios.",
+  "voice": "em_alex",
+  "speed": 0.88,
+  "lang": "es"
+ },
+ {
+  "id": "o2",
+  "text": "¿Fe o misterio? Te leo en los comentarios.",
+  "voice": "em_alex",
+  "speed": 0.88,
+  "lang": "es"
+ }
+]

@@ -36,6 +36,10 @@ Este repositorio tiene dos cosas:
   - `shorts/`: 6 Shorts con arranque en frío (~60 s). `subtitulos/`, miniaturas `miniatura-a/b` y `YOUTUBE.md`.
   - Ojo: `mix.py` tarda unos 5 min y `render_scene.sh` otros 6; lanza cada uno por separado y con tiempo suficiente.
 
+- **Lourdes** (mismo estilo cómic de papel): `lourdes/`
+  - `GUION.md` (6 partes, cada parte es un Short; tono respetuoso: lo que la Iglesia reconoce se cuenta como tal y el resto «según cuentan»), `voz/`, `film/` (copia de la de Baba Vanga + `lscenery.js` con gruta, Señora de blanco, manantial, procesión, piscinas, basílica, urna), `lourdes-completo.mp4` (4:39).
+  - `shorts/`: 6 Shorts con arranque en frío (`mkshorts3.py`, recorte por `KEEP`). `subtitulos/`, `portadas/`, miniaturas `miniatura-a/b` y `YOUTUBE.md`.
+
 ## Cómo se produce (siempre gratis)
 - Herramienta: **Lemo-Opuscar** (es lo que el usuario quiere). **En un chat o contenedor nuevo no está instalada: lo primero es instalarla, sin preguntar.** Ejecuta `sh instalar-lemo.sh` desde la raíz del repo: clona github.com/lemomo-ai/lemo-opuscar en `/root/lemo-opuscar` e instala las dependencias, incluidas la voz y la música (tarda unos minutos). Si está disponible la skill `lemo-opuscar:lemo-opuscar`, también sirve. Usa `LEMO_ANGLE=swiftshader`: no hay GPU.
 - **Estilo actual: cómic de papel recortado**, inspirado en el *Comic History* de la librería (nº 56) pero **dibujado en código, sin IA de pago**. Para un tema nuevo, copia `padre-pio/film/` y reutiliza:
